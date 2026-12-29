@@ -1,0 +1,7 @@
+# Core packages
+
+pandas==2.2.1
+streamlit==1.35.0
+faker==24.8.0
+pymysql==1.1.0
+nbimporter==0.3.4
